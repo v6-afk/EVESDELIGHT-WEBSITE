@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ACGEM Africa — Modern Landing Page Concept</title>
+<style>
+:root{--ink:#071a33;--green:#0757a6;--green2:#0b3f78;--gold:#4aa3ff;--cream:#eef6ff;--white:#fff;--muted:#64716d;--line:#dfe5df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{text-decoration:none;color:inherit}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{max-width:1180px;margin:auto;height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.logo{font-weight:900;letter-spacing:-.04em;font-size:20px;color:var(--green)}.logo span{display:block;font-size:9px;letter-spacing:.16em;color:var(--gold);margin-top:-3px}
+.links{display:flex;gap:28px;font-size:13px;font-weight:700}.links a:hover{color:var(--green)}
+.cta{background:var(--green);color:#fff;padding:12px 18px;border-radius:4px;font-size:12px;font-weight:800}.menu{display:none}
+.hero{background:linear-gradient(115deg,#061c38 0%,#0757a6 58%,#0b3f78 100%);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-170px;top:-160px;box-shadow:0 0 0 70px rgba(74,163,255,.05),0 0 0 140px rgba(74,163,255,.025)}
+.heroin{max-width:1180px;margin:auto;padding:100px 24px 92px;display:grid;grid-template-columns:1.15fr .85fr;gap:70px;position:relative;z-index:1}
+.kicker{color:#e3bd65;text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:900}.hero h1{font-size:clamp(48px,6vw,78px);line-height:.98;letter-spacing:-.055em;margin:18px 0 24px;max-width:720px}.hero p{font-size:18px;color:#dbeaff;max-width:610px}.actions{display:flex;gap:12px;margin-top:32px}.btn{padding:14px 20px;border-radius:3px;font-weight:800;font-size:13px}.primary{background:#fff;color:var(--green)}.ghost{border:1px solid rgba(255,255,255,.4)}
+.hero-card{align-self:end;background:#fff;color:var(--ink);padding:28px;border-radius:5px;box-shadow:0 25px 60px rgba(0,0,0,.2)}.hero-card small{color:var(--gold);font-weight:900;letter-spacing:.12em;text-transform:uppercase}.hero-card h3{font-size:27px;line-height:1.1;margin:10px 0}.hero-card p{font-size:14px;color:var(--muted)}
+.strip{border-bottom:1px solid var(--line);background:var(--cream)}.stripin{max-width:1180px;margin:auto;padding:24px;display:flex;justify-content:space-between;gap:20px;align-items:center}.stat strong{font-size:25px}.stat span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.section{max-width:1180px;margin:auto;padding:90px 24px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-weight:900}.title{font-size:clamp(34px,4vw,52px);line-height:1.05;letter-spacing:-.04em;margin:10px 0 18px}.intro{max-width:700px;color:var(--muted)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.about p{font-size:18px;color:#485651}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}.card{border:1px solid var(--line);padding:28px;background:#fff;min-height:205px;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(16,36,31,.08)}.num{font-size:12px;color:var(--gold);font-weight:900}.card h3{margin:24px 0 8px;font-size:20px}.card p{color:var(--muted);font-size:14px}
+.feature{background:var(--cream)}.featurein{max-width:1180px;margin:auto;padding:90px 24px;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.panel{background:var(--green);color:#fff;padding:42px}.panel h2{font-size:40px;line-height:1.05;margin:10px 0 18px}.panel p{color:#dbeaff}.link{display:inline-block;margin-top:18px;color:#e3bd65;font-weight:900;font-size:13px}
+.posts{display:grid;grid-template-columns:1.3fr .7fr;gap:18px;margin-top:38px}.post{border-top:3px solid var(--green);padding:25px;background:#f9faf8}.post h3{font-size:22px;line-height:1.2}.post p{font-size:13px;color:var(--muted)}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--green);font-weight:900}
+.contact{background:var(--ink);color:#fff}.contactin{max-width:1180px;margin:auto;padding:80px 24px;display:flex;justify-content:space-between;gap:40px;align-items:center}.contact p{color:#c9d9eb;max-width:560px}.contact .btn{background:#fff;color:var(--green)}
+footer{background:#041226;color:#9ca9a4;padding:24px;text-align:center;font-size:11px}
+@media(max-width:800px){.links,.nav .cta{display:none}.menu{display:block}.heroin,.about,.featurein,.posts{grid-template-columns:1fr}.hero-card{margin-top:20px}.grid{grid-template-columns:1fr 1fr}.stripin{flex-wrap:wrap}.contactin{display:block}.contact .btn{display:inline-block;margin-top:15px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.navin{height:68px}.hero h1{font-size:48px}.heroin{padding-top:70px}}
+
+/* MOBILE-FIRST PRESENTATION ENHANCEMENTS */
+@media (max-width: 800px){
+  body{overflow-x:hidden}
+  .nav{position:sticky;top:0}
+  .navin{height:68px;padding:0 18px}
+  .logo{font-size:17px}
+  .logo span{font-size:7px;letter-spacing:.11em}
+  .links,.nav .cta{display:none}
+  .menu{display:flex;width:42px;height:42px;border:1px solid #d7e5f3;border-radius:8px;align-items:center;justify-content:center;color:var(--green);font-size:21px;background:#fff}
+  .heroin{display:block;padding:64px 20px 58px}
+  .hero h1{font-size:clamp(43px,13vw,58px);line-height:.94;margin:15px auto 20px;text-align:center}
+  .hero p{font-size:16px;line-height:1.65;text-align:center;margin-left:auto;margin-right:auto}
+  .hero .kicker{text-align:center}
+  .actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:25px}
+  .btn{text-align:center;width:100%;padding:14px 16px}
+  .hero-card{margin-top:38px;padding:24px}
+  .hero-card h3{font-size:23px}
+  .stripin{display:grid;grid-template-columns:1fr 1fr;padding:20px;gap:18px}
+  .stat strong{font-size:22px}
+  .section{padding:62px 20px}
+  .about{display:block}
+  .about>div+div{margin-top:28px}
+  .title{font-size:36px;line-height:1.02}
+  .intro{font-size:15px}
+  .about p{font-size:16px}
+  .grid{grid-template-columns:1fr;gap:12px;margin-top:28px}
+  .card{min-height:0;padding:24px}
+  .card h3{margin:18px 0 7px;font-size:19px}
+  .featurein{display:block;padding:62px 20px}
+  .panel{margin-top:32px;padding:30px 24px}
+  .panel h2{font-size:32px}
+  .posts{grid-template-columns:1fr;gap:12px;margin-top:28px}
+  .post{padding:22px}
+  .post h3{font-size:20px}
+  .contactin{display:block;padding:62px 20px}
+  .contact .title{font-size:36px}
+  footer{padding:22px 18px;line-height:1.8}
+}
+@media (max-width:390px){
+  .hero h1{font-size:42px}
+  .stripin{grid-template-columns:1fr}
+  .section{padding-left:18px;padding-right:18px}
+  .featurein{padding-left:18px;padding-right:18px}
+}
+
+</style>
+</head>
+<body>
+<nav class="nav"><div class="navin">
+<a class="logo" href="#">ACGEM AFRICA<span>GOVERNANCE • ECONOMIC MANAGEMENT</span></a>
+<div class="links"><a href="#about">About</a><a href="#work">What We Do</a><a href="#research">Research</a><a href="#insights">Insights</a><a href="#contact">Contact</a></div>
+<a class="cta" href="#contact">WORK WITH US</a><div class="menu">☰</div>
+</div></nav>
+
+<header class="hero"><div class="heroin">
+<div><div class="kicker">African Center for Governance & Economic Management</div>
+<h1>Better governance.<br>Stronger Africa.</h1>
+<p>Advancing evidence-based policy, institutional capacity and sustainable economic development across Africa.</p>
+<div class="actions"><a class="btn primary" href="#research">Explore our research →</a><a class="btn ghost" href="#about">Discover ACGEM</a></div></div>
+<div class="hero-card"><small>Featured insight</small><h3>From elections to governance: managing for results</h3><p>Research, dialogue and practical policy recommendations designed to turn ideas into measurable institutional progress.</p><a class="link" href="#insights">READ THE REPORT →</a></div>
+</div></header>
+
+<div class="strip"><div class="stripin">
+<div class="stat"><strong>01</strong><span>Evidence-led policy</span></div><div class="stat"><strong>02</strong><span>Institutional reform</span></div><div class="stat"><strong>03</strong><span>Capacity development</span></div><div class="stat"><strong>04</strong><span>Africa-wide partnerships</span></div>
+</div></div>
+
+<section class="section about" id="about"><div><div class="eyebrow">Who we are</div><h2 class="title">Ideas that move institutions forward.</h2></div>
+<div><p>ACGEM is dedicated to promoting effective governance and sustainable economic development across Africa.</p><p>We bring together experts, scholars, policymakers and practitioners to address governance challenges, strengthen economic management and support evidence-based decision-making.</p><a class="link" href="#">LEARN MORE ABOUT ACGEM →</a></div></section>
+
+<section class="section" id="work"><div class="eyebrow">Our work</div><h2 class="title">From research to real-world impact.</h2><p class="intro">A focused portfolio built around the policy, institutional and economic challenges shaping Africa's future.</p>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Research & Analysis</h3><p>Rigorous analysis that helps leaders understand complex governance and economic questions.</p></div>
+<div class="card"><div class="num">02</div><h3>Technical Assistance</h3><p>Practical expertise that strengthens institutions, systems and policy implementation.</p></div>
+<div class="card"><div class="num">03</div><h3>Capacity Development</h3><p>Building the skills and capabilities required for sustainable institutional performance.</p></div>
+<div class="card"><div class="num">04</div><h3>Knowledge Sharing</h3><p>Connecting ideas, evidence and experience through dialogue, publications and events.</p></div>
+<div class="card"><div class="num">05</div><h3>Policy Advocacy</h3><p>Turning credible evidence into conversations that influence better policy choices.</p></div>
+<div class="card"><div class="num">06</div><h3>Strategic Partnerships</h3><p>Collaborating with institutions across Africa and internationally to scale impact.</p></div>
+</div></section>
+
+<section class="feature" id="research"><div class="featurein">
+<div><div class="eyebrow">Research & knowledge</div><h2 class="title">Africa needs policy grounded in evidence.</h2><p class="intro">Explore policy briefs, country profiles, reports, relevant readings and research-led perspectives on governance and economic management.</p><a class="link" href="#insights">VIEW RESEARCH →</a></div>
+<div class="panel"><div class="eyebrow">Featured report</div><h2>Balancing fiscal and monetary policies in Africa</h2><p>A governance challenge requiring coordinated institutions, sound economic management and informed public dialogue.</p><a class="link" href="#">READ FEATURE →</a></div>
+</div></section>
+
+<section class="section" id="insights"><div class="eyebrow">Latest insights</div><h2 class="title">What we're thinking about.</h2>
+<div class="posts">
+<article class="post"><div class="tag">Policy analysis</div><h3>Where Angels Fear to Tread: Mahama, Nkrumah, and the Audacity of African Leadership</h3><p>Ideas and perspectives on leadership, institutions and Africa's place in a changing global order.</p><a class="link" href="#">READ MORE →</a></article>
+<article class="post"><div class="tag">Governance</div><h3>The End of the Monolith</h3><p>Examining shifts in the international system and what they mean for Africa.</p><a class="link" href="#">READ MORE →</a></article>
+<article class="post"><div class="tag">Economic policy</div><h3>Public Corruption in Ghana and its Influence on Monetary and Fiscal Policy Making</h3><p>Research examining the relationship between governance and economic policy.</p><a class="link" href="#">READ MORE →</a></article>
+</div></section>
+
+<section class="contact" id="contact"><div class="contactin"><div><div class="eyebrow">Start a conversation</div><h2 class="title">Let's build stronger institutions together.</h2><p>Partner with ACGEM on research, technical assistance, capacity development, policy dialogue or strategic initiatives.</p></div><a class="btn" href="mailto:info@acgemafrica.org">CONTACT ACGEM →</a></div></section>
+<footer>© 2026 ACGEM Africa · Accra, Ghana · +233 30 279 5346 · info@acgemafrica.org</footer>
+</body>
+</html>
